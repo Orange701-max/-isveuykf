@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <style>
+            body{ background: lightyellow;}
+            h1, h3 { color: darkorange;}
+            .box {background: white; color: darkorange;}
+        </style>
+</head>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+        
+        <div class="container py-4">
+            <h1 class="mb-1">My Magic Word Lab</h1>
+            <button class="btn btn-warning" onclick="checkTypes()">What type is it?</button>
+            <div id="typeResult" class="box p-3 mt-3 rounded">Press the button to reveal the secret type</div>
+        </div>
+
+    </div></div>
+
+        <div class="card mb4">
+            <div class="card-body">
+                <h3 class="card-title">Switch the Type</h3>
+                <input id="numIn" class="form-control mb-2" placeholder="Type any number here (try: 42)">
+                <button class="btn btn-warning mr-2" onclick="toStr()">Turn into text</button>
+                <button class="btn btn-warning mr-2" onclick="toNum()">Turn into number</button>
+                <div id="convResult" class="box p-3 mt-3 rounded">Type a number above, then press a button</div>
+            </div>
+
+    </div></div>
+
+    
+</body>
+
+</html>
